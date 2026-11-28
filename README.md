@@ -28,17 +28,18 @@ A personalized companion designed to understand each mother's individual needs. 
 
 ## 📱 App Preview
 
-### Overview
-<!-- Add screenshot: screenshots/overview.png -->
+### 🏠 Overview
+![Overview](screenshots/overview.png)
 
-### Health Tracking
-<!-- Add screenshot: screenshots/health-tracking.png -->
+### 🩺 Health Tracking
+![Health Tracking](screenshots/health-tracking.png)
 
-### Self-Care
-<!-- Add screenshot: screenshots/self-care.png -->
+### 🌷 Self-Care
+![Self-Care](screenshots/self-care.png)
 
-### Jaqynym
-<!-- Add screenshot: screenshots/jaqynym.png -->
+### 🤍 Jaqynym — Your Personal Companion
+![Jaqynym](screenshots/jaqynym.png)
+
 
 ## 🎯 Purpose
 
